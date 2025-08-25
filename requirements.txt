@@ -1,0 +1,3 @@
+ijson==3.4.0
+opensearch-py==3.0.0
+requests==2.32.5
